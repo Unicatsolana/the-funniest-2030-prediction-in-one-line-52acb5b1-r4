@@ -7,7 +7,7 @@ office, home, family, transport, school, health, pets, and public services,
 and kept away from this account's earlier accepted angles (family group
 chat, science-fair volcano, tooth-fairy invoice).
 
-1. By 2030, the office AI will cancel half our meetings, starting with the one scheduled to discuss canceling meetings. **(selected)**
+1. By 2030, our office AI will cancel half our meetings, starting with Monday's meeting about canceling meetings. **(selected; tightened from "the one scheduled to discuss canceling meetings" — Monday's gives the loop a specific target and cuts the setup)**
 2. In 2030, my fridge will order milk before I run out, then judge me for the cake it saw coming.
 3. By 2030, Grandpa's hearing aids will caption dinner and translate the grandkids, and still miss every mention of dishes.
 4. In 2030, self-driving cars will honk politely, and one driver will still wave at the empty seat out of habit.
@@ -51,4 +51,4 @@ first six words, the joke is a self-referential loop that needs no setup
 beyond the line itself, and the punch word is the last one. It is an adult
 workplace angle, unlike the family-and-kids angles of this account's earlier
 entries, so under Force_Last it does not compete with its own siblings.
-116 characters, one line, wholesome.
+110 characters, one line, wholesome.
